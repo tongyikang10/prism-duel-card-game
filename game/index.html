@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism Duel — Elemental Card Clash</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage" aria-label="Prism Duel, an elemental card game against the Warden Vex">
+  <div id="backdrop" aria-hidden="true"></div>
+
+  <!-- Opponent bar: portrait, life, shield, affinity, face-down hand -->
+  <section id="ai-bar" class="duelist-bar"></section>
+
+  <!-- Arena: last cards played, round banner, battle log -->
+  <section id="arena">
+    <div id="played-ai" class="played-slot"></div>
+    <div id="arena-centre">
+      <div id="round-banner"></div>
+      <div id="versus" aria-hidden="true">VS</div>
+      <ol id="battle-log" aria-live="polite"></ol>
+    </div>
+    <div id="played-player" class="played-slot"></div>
+  </section>
+
+  <!-- Player bar + hand -->
+  <section id="player-bar" class="duelist-bar"></section>
+  <section id="hand" aria-label="Your hand. Click a card, or press its number key, to play it."></section>
+  <footer id="controls-bar"></footer>
+
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="overlay"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
